@@ -30,7 +30,7 @@ substituem trabalho manual por processos automatizados e auditáveis.
 
 ### Contato
 
-[LinkedIn](https://linkedin.com/in/luisbf) · luisbf2003@gmail.com
+[LinkedIn](www.linkedin.com/in/luis-felipe-barbosa-ferreira-33a0a9210) · luisbf2003@gmail.com
 
 <details>
 <summary><b>🇺🇸 English version</b></summary>
