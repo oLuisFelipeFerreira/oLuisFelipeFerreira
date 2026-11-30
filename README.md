@@ -34,7 +34,7 @@ Estudante de Ciência da Computação e Analista de TI na indústria metalúrgic
 
 ### Contato
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](www.linkedin.com/in/luis-felipe-barbosa-ferreira-33a0a9210)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/luisbf)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:luisbf2003@gmail.com)
 
 <details>
